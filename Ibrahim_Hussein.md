@@ -11,7 +11,7 @@ Web Development
 
 ## 📂 Project Final-ka (Week 4)
 - Repo link: https://github.com/Bidaar114/Hami_minimarket_Task_w_4-
-- Sharaxaad: Full-stack mini market cart app with HTML, CSS and JavaScript
+- Sharaxaad: Frontend mini market cart app with HTML, CSS and JavaScript
 
 ## 💡 Skills
 - HTML, CSS, JavaScript, React and Next js
